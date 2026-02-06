@@ -1,0 +1,19 @@
+<div class="bg-slate-100 overflow-hidden w-screen h-screen antialiased text-slate-300 selection:bg-blue-600 selection:text-white">
+  <div class="flex w-screen h-screen">
+
+    <!-- SIDEBAR -->
+    <aside
+      id="menu"
+      class="w-[220px] bg-gray-900 h-screen text-slate-300 fixed left-0 top-0"
+    >
+      <gifs-side-menu-header />
+      <gifs-side-menu-options />
+    </aside>
+
+    <!-- MAIN CONTENT (ÚNICO SCROLL) -->
+    <main class="ml-[220px] flex-1 h-screen overflow-hidden px-4 text-slate-800">
+      <router-outlet />
+    </main>
+
+  </div>
+</div>
